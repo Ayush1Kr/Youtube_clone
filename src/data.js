@@ -1,4 +1,4 @@
-export const API_KEY='AIzaSyDMHR6vobQQPIgME22LMCdFxa9WFQhULjA';
+export const API_KEY='AIzaSyDMHR6vobQQPIgME22LMCdFxa';
 
 export const value_convertor=(value)=>{
     if(value>1000000)
